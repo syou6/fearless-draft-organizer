@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules
+dist
+
+# Environment
+.env
+
+# GRID data: raw or derived GRID files must never be committed
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+grid-data/
+stl-hackathon-2026-grid-starter/
